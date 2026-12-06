@@ -1,21 +1,21 @@
-# Gemini 网页额度连接器 · 1.0.8
+# Gemini 网页额度连接器 · 1.0.9
 
 该连接器读取 Gemini 官方用量页中的当前周期和每周已使用百分比、重置文字，并同步到本机 BgMon。安装包已包含连接器，使用者无需 Python、Git 或 Node.js。
 
 ## 其它电脑首次安装
 
-1. 从 https://github.com/elong007/bgmon-releases/releases/latest 下载 `BgMon-Setup-1.0.8-x64.exe`，双击完成安装并启动 BgMon。已有旧版时先右键托盘“退出”，再覆盖安装，保留本机配置。
+1. 从 https://github.com/elong007/bgmon-releases/releases/latest 下载 `BgMon-Setup-1.0.9-x64.exe`，双击完成安装并启动 BgMon。已有旧版时先右键托盘“退出”，再覆盖安装，保留本机配置。
 2. 右键心电图托盘，点击“Gemini 网页连接器（打开目录）”。默认文件夹是 `%LOCALAPPDATA%\Programs\BgMon\GeminiBridge`；自定义安装位置时，以托盘打开的文件夹为准。
 3. 在你实际使用 Gemini 的浏览器配置文件中打开扩展管理页：Chrome 为 `chrome://extensions`，Edge 为 `edge://extensions`。开启“开发者模式”，点击“加载已解压的扩展程序”。
 4. 选择上一步的 **GeminiBridge 文件夹本身**，其内应直接有 `manifest.json`。不要选择安装程序、ZIP 文件或上一级 BgMon 文件夹。检查列表中出现“BgMon Gemini 网页额度连接器”，且开关已启用。
 5. 在同一浏览器、同一配置文件中正常登录你要监控的 Google 账号，并打开 https://gemini.google.com/usage 。首次确认能看到“当前用量”和“每周限额”两张用量卡，之后可关闭标签页。连接器按监控前台请求自动后台打开用量页、读取后关闭临时页；手动打开的页面保留。
-6. 将 **BgMon 监控面板切到前台并保持焦点**，等待约 30 秒。Gemini 卡片分两行显示本周剩余和当前周期剩余，各自有独立百分比、进度条及重置时间。
+6. 将 **BgMon 监控面板切到前台并保持焦点**，等待约 30 秒。ChatGPT / Codex 与 Gemini 均只显示本周剩余百分比、进度条和本周重置时间。
 
 连接器可以在 Chrome 或 Edge 中使用，任选一个加载即可。若两者登录了不同的 Google 账号，不要同时启用连接器，以免同一个监控卡片交替接收不同账号的数据。各台电脑需分别安装程序、加载连接器和登录 Google；旧电脑的账号、Cookie、密钥和额度缓存不会通过安装包迁移。
 
 ## 单独使用连接器 ZIP
 
-如果已安装 BgMon 1.0.2 或更新版本，也可从发布页下载 `GeminiBridge-1.0.8.zip`。先解压到固定文件夹，再按上述步骤加载；不要删除、移动或改名这个文件夹，否则浏览器可能无法加载连接器。普通安装包用户直接使用安装目录的 GeminiBridge 即可，无需另下载 ZIP。
+如果已安装 BgMon 1.0.2 或更新版本，也可从发布页下载 `GeminiBridge-1.0.9.zip`。先解压到固定文件夹，再按上述步骤加载；不要删除、移动或改名这个文件夹，否则浏览器可能无法加载连接器。普通安装包用户直接使用安装目录的 GeminiBridge 即可，无需另下载 ZIP。
 
 ## 升级与从源码版迁移
 
