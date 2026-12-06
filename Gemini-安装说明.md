@@ -1,10 +1,10 @@
-# Gemini 网页额度连接器 · 1.0.6
+# Gemini 网页额度连接器 · 1.0.7
 
 该连接器读取 Gemini 官方用量页中的当前周期和每周已使用百分比、重置文字，并同步到本机 BgMon。安装包已包含连接器，使用者无需 Python、Git 或 Node.js。
 
 ## 其它电脑首次安装
 
-1. 从 https://github.com/elong007/bgmon-releases/releases/latest 下载 `BgMon-Setup-1.0.6-x64.exe`，双击完成安装并启动 BgMon。已有旧版时先右键托盘“退出”，再覆盖安装，保留本机配置。
+1. 从 https://github.com/elong007/bgmon-releases/releases/latest 下载 `BgMon-Setup-1.0.7-x64.exe`，双击完成安装并启动 BgMon。已有旧版时先右键托盘“退出”，再覆盖安装，保留本机配置。
 2. 右键心电图托盘，点击“Gemini 网页连接器（打开目录）”。默认文件夹是 `%LOCALAPPDATA%\Programs\BgMon\GeminiBridge`；自定义安装位置时，以托盘打开的文件夹为准。
 3. 在你实际使用 Gemini 的浏览器配置文件中打开扩展管理页：Chrome 为 `chrome://extensions`，Edge 为 `edge://extensions`。开启“开发者模式”，点击“加载已解压的扩展程序”。
 4. 选择上一步的 **GeminiBridge 文件夹本身**，其内应直接有 `manifest.json`。不要选择安装程序、ZIP 文件或上一级 BgMon 文件夹。检查列表中出现“BgMon Gemini 网页额度连接器”，且开关已启用。
@@ -15,7 +15,7 @@
 
 ## 单独使用连接器 ZIP
 
-如果已安装 BgMon 1.0.2 或更新版本，也可从发布页下载 `GeminiBridge-1.0.6.zip`。先解压到固定文件夹，再按上述步骤加载；不要删除、移动或改名这个文件夹，否则浏览器可能无法加载连接器。普通安装包用户直接使用安装目录的 GeminiBridge 即可，无需另下载 ZIP。
+如果已安装 BgMon 1.0.2 或更新版本，也可从发布页下载 `GeminiBridge-1.0.7.zip`。先解压到固定文件夹，再按上述步骤加载；不要删除、移动或改名这个文件夹，否则浏览器可能无法加载连接器。普通安装包用户直接使用安装目录的 GeminiBridge 即可，无需另下载 ZIP。
 
 ## 升级与从源码版迁移
 
