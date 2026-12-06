@@ -1,10 +1,10 @@
 # 后台监控与截图助手
 
-Windows 安装包与自动更新发布仓库。当前版本 **1.0.5**；应用源码在独立私有仓库维护，本仓库只提供安装包、浏览器连接器和用户说明。
+Windows 安装包与自动更新发布仓库。当前版本 **1.0.6**；应用源码在独立私有仓库维护，本仓库只提供安装包、浏览器连接器和用户说明。
 
 ## 下载与安装
 
-[下载最新正式版](https://github.com/elong007/bgmon-releases/releases/latest)，选择 `BgMon-Setup-1.0.5-x64.exe` 双击安装。支持 Windows 10 1809+ / Windows 11 x64，无需 Python、Git、Node.js 或 GitHub 登录凭据。缺少 WebView2 时自动联网补装。
+[下载最新正式版](https://github.com/elong007/bgmon-releases/releases/latest)，选择 `BgMon-Setup-1.0.6-x64.exe` 双击安装。支持 Windows 10 1809+ / Windows 11 x64，无需 Python、Git、Node.js 或 GitHub 登录凭据。缺少 WebView2 时自动联网补装。
 
 包含 GPU/CPU/内存/网速/磁盘状态、截图标注、DeepSeek 余额、Codex 周额度及 Gemini 网页额度；额度仅在面板前台刷新，长说明自动横向滚动。
 
@@ -16,7 +16,7 @@ Windows 安装包与自动更新发布仓库。当前版本 **1.0.5**；应用�
 
 ## Gemini 网页额度
 
-安装包包含 GeminiBridge 文件夹，需要在各电脑的 Chrome/Edge 手动加载并登录 Google，保留 https://gemini.google.com/usage 标签。首次请把连接器也重载至1.0.5，并使用固定安装目录；后续程序更新该目录时可自动重新加载连接器。新增浏览器权限仍需使用者确认。
+安装包包含 GeminiBridge 文件夹，需要在各电脑的 Chrome/Edge 首次手动加载并登录 Google。1.0.6起无需常驻用量页：前台需要刷新时自动在后台打开，读取后关闭扩展创建的临时页，手动打开的页面保留。首次请把连接器也重载至1.0.5，并使用固定安装目录；后续程序更新该目录时可自动重新加载连接器。新增浏览器权限仍需使用者确认。
 
 [完整安装与升级](安装说明.md) · [Gemini连接器安装与排查](Gemini-安装说明.md) · [自动更新和故障恢复](自动更新说明.md)
 
