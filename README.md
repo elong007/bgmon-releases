@@ -1,10 +1,10 @@
 # 后台监控与截图助手
 
-Windows 安装包与自动更新发布仓库。当前版本 **1.0.11**；应用源码在独立私有仓库维护，本仓库只提供安装包、浏览器连接器和用户说明。
+Windows 安装包与自动更新发布仓库。当前版本 **1.0.12**；应用源码在独立私有仓库维护，本仓库只提供安装包、浏览器连接器和用户说明。
 
 ## 下载与安装
 
-[下载最新正式版](https://github.com/elong007/bgmon-releases/releases/latest)，选择 `BgMon-Setup-1.0.11-x64.exe` 双击安装。支持 Windows 10 1809+ / Windows 11 x64，无需 Python、Git、Node.js 或 GitHub 登录凭据。缺少 WebView2 时自动联网补装。
+[下载最新正式版](https://github.com/elong007/bgmon-releases/releases/latest)，选择 `BgMon-Setup-1.0.12-x64.exe` 双击安装。支持 Windows 10 1809+ / Windows 11 x64，无需 Python、Git、Node.js 或 GitHub 登录凭据。缺少 WebView2 时自动联网补装。
 
 包含 GPU/CPU/内存/网速/磁盘状态、截图标注、DeepSeek 余额、Codex 周额度及 Gemini 网页额度；额度仅在面板前台刷新，长说明自动横向滚动。
 
