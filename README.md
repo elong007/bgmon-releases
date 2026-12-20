@@ -1,8 +1,8 @@
 # 后台监控与截图助手
 
-**最新正式版 1.0.18** · Windows 10 1809 及以上或 Windows 11，均需 x64 系统
+**最新正式版 1.0.19** · Windows 10 1809 及以上或 Windows 11，均需 x64 系统
 
-[下载 Windows 安装包](https://github.com/elong007/bgmon-releases/releases/latest/download/BgMon-Setup-1.0.18-x64.exe) · [版本说明及 SHA-256](https://github.com/elong007/bgmon-releases/releases/latest) · [安装指南](安装说明.md)
+[下载 Windows 安装包](https://github.com/elong007/bgmon-releases/releases/latest/download/BgMon-Setup-1.0.19-x64.exe) · [版本说明及 SHA-256](https://github.com/elong007/bgmon-releases/releases/latest) · [安装指南](安装说明.md)
 
 双击安装，无需管理员权限、Python、Git 或 GitHub 账号。缺少 WebView2 时会联网补装。安装包未做代码签名。个人配置保存在 `%APPDATA%\BgMon`，升级时保留。
 
@@ -14,7 +14,7 @@
 
 ## 使用与配置
 
-左键托盘图标可查看 GPU、CPU、内存、网络、磁盘、DeepSeek 余额、Codex 和 Gemini 额度。按 `Ctrl + Alt + S` 可截图标注。
+左键托盘图标可查看 GPU、CPU、内存、网络、磁盘、DeepSeek 余额、Codex 和 Gemini 额度。按 `Ctrl + Alt + S` 框选截图区域后，默认选中「矩形」，拖动即可画红框。点击工具栏的「箭头」可切换工具。
 
 Gemini 卡片显示 Google AI Pro 在 Antigravity 的本周和 5 小时剩余额度。该功能依赖每台电脑上的第三方工具 Antigravity Context Meter。旧版浏览器连接器可以停用。其他监控功能和自动更新不依赖这个工具。
 
